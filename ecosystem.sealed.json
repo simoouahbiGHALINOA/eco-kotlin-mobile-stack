@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-kotlin-mobile-stack",
+  "iv": "juH37rqN2yCdjEcH",
+  "authTag": "udd4qEXrNi_ElyCG_payRQ",
+  "ciphertext": "aMU-d0Ir0MsoD9PF0pbfjYC6e_-QAx6yvC6-3u1SQ9aDa34jBD0z_BvlWoRTXyJ7hmw3JiLdgdKWdVoZCaDwp8QCtBmFCrFAIG21qJRJo_9cl_Xq0lyITV03LERZxR5useCaL52fEcPhKnwP_OVjCGG4aKBYLm_lqoUFfRAM74e47syaus_5fJpt_fonlygs11RUUP31P3eqZuo2oM7Qy_N7tC0NfA3ciXEorzOae22-Ef6nDc1icTGJRkBlTjntRj9-xNPLJtipzMIIgSi6wD20Sf9hBxB2k9CJZNmoWCFyNaLrOZu6ZFZB3OlMbOK0h3sRZH3BVHa9_Hv1YKk7LHTU07YhpRnN4Wnc0EfEkR6TtxzPLkJySqvHhT1xlr7w14QEe-tQOvvac1KeLsNeN17eA-oSVTEaZ3BAzUJ7j6w1FCFwkkuuIjEOwp6_Zh4TzwoYU7FEyDssHvybvL4mMGz1JbPz6t3VCIX-zb46-udQg0B9K0pfcpyzeLA0okfUVobqMSgiAntrfRvGn74iGr4fplYpShzC75T6ZiS3IoTiwgW1PK7Yx9aw4UmiyX0yZ8T-apM3bx-45zKRi8Yh5NC2QBTsq9I6YguVbS-x6fuZi7U4RDa3VK-sgqyFjRemAeK0tN_car4ey5tASIaMbymeZCJ5V0W39CO8O3d5Q1wz1GTOBIk067_CS36klVa4X4LvJpesDleyziL29zBDX1Q2xwLxAbiMEWLV3mTxUuyBDa3e7_SPoMgtRg",
+  "encryptedAt": "2026-12-11T08:45:15.782Z"
+}
